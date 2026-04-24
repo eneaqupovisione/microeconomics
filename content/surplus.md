@@ -1,0 +1,2 @@
+benefit che l'agente ottiene dallo scambio, che lo incentiva a produrre (surplus del produttore) o consumare (surplus del consumatore)
+Quando si ha distruzione del surplus si parla di [[perdita secca di benessere]] 

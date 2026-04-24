@@ -1,0 +1,3 @@
+-Gli scambi possono arrichire gli agenti
+-I [[Capitolo 3 - Il mercato |mercati]] sono di norma un buon meccanismo per organizzare l'attività economica
+-I governi possono talvolta migliorare i risultati di mercato

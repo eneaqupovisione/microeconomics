@@ -1,0 +1,2 @@
+La differenza tra la quantità prodottta e quella che l'impresa in [[concorrenza monopolistica]] riesce a vendere al minimo del [[costo medio]] ($AC$) 
+![[Screenshot 2026-04-23 alle 14.41.07.png]] cioè la quantità $q^*$ al prezzo $p^*$ è minore della quantità che coinciderebbe al prezzo $p_2$ (la retta che collegherebbe l'asse verticale al punto minimo di $AC$)... questo perchè l'impresa può scegliere se produrre di meno a un margine maggiore o produrre di più a un prezzo inferiore.

@@ -1,0 +1,4 @@
+È la differenza tra ciò che l'[[produttore|impresa]] guadagna e quello che guadagnerebbe impiegando le stesse risorse nell'alternativa migliore disponibile (cioè considerato il [[costo-opportunità]] di ogni risorsa). $ProfittoEconomico=RicaviTotali-CostoEconomico$
+Si dice che il profitto economico nullo sia la [[equilibrio di mercato di lungo periodo]] perchè:
+	Se il profitto economico è positivo -> entrano nuove imprese -> il prezzo del bene scende (per la [[legge dell'offerta]] a parità di domanda, un'offerta maggiore derivante da più impresa abbassa il prezzo). 
+	Se il profitto economico è negativo -> le imprese escono -> il prezzo del bene venduto risale.

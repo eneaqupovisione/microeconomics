@@ -1,0 +1,2 @@
+Sono i rendimenti tipici di un industria dove la specializzazione e le [[economie di scala]] interne non abbattono i costi medi ma nemmeno li penalizzano.
+Lo sono le aziende per cui $\lambda=1$ in $f(tL,tK)=t^\lambda \cdot Q$ 

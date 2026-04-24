@@ -1,0 +1,4 @@
+
+Il costo contabile include solo i costi espliciti, cioè i pagamenti monetari effettivamente sostenuti.
+Il costo economico include i costi espliciti ma anche quelli impliciti (i [[costo-opportunità|costi opportunità]], cioè il valore delle risorse impiegate nelle attività, che avrebbero potuto essere usate altrove (esempio il proprietario che lavora nella propria impresa senza percepire stipendio rinuncia al salario che guadagnerebbe altrove). $CostoEconomico= CostoContabile + CostiOpportunita$ Questo implica che un' impresa può avere [[profitto contabile]] positivo ma [[profitto economico]] negativo: cioè guadagna qualcosa, ma meno di quello che guadagnerebbe impiegando le stesse risorse altrove.
+Il profitto economico nullo è quindi la [[equilibrio di mercato di lungo periodo]] in [[concorrenza perfetta]]

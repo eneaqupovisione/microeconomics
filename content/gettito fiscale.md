@@ -1,0 +1,3 @@
+ammontare totale dell'imposta moltiplicata per tutte le unità scambiate $Q_t$.
+Generalmente il gettito fiscale non copre tutta la perdita di surplus degli agenti privati e si ha quindi [[perdita secca di benessere]], che è in un certo senso il costo di efficienza che la società paga per avere risorse e servizi (difesa, giustizia, istruzione, sanità, infrastrutture...).
+Il compito della politica fiscale è minimizzare la perdita secca a parità di gettito.

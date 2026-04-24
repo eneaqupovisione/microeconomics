@@ -1,0 +1,2 @@
+Sono i rendimenti tipici nelle fasi iniziali di un industria dove la specializzazione e le [[economie di scala]] interne abbattono i costi medi.
+Lo sono le aziende per cui $\lambda>1$ in $f(tL,tK)=t^\lambda \cdot Q$ 

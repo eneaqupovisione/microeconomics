@@ -1,0 +1,1 @@
+Insieme di tutte le [[curve di indifferenza]] di un consumatore

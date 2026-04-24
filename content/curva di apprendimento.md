@@ -1,0 +1,2 @@
+Descrive la riduzione del [[costo medio|costo unitario]] di [[funzione di produzione|produzione]] che si ottiene con l'accumulo di esperienza produttiva nel tempo.
+Un [[produttore|impresa]] che accumula esperienza più rapidamente dei concorrenti ottiene un vantaggio di costo strutturale difficile da colmare. Questo può giustificare strategie di prezzo aggressivo nelle fasi iniziali per accelerare l'accumulo di esperienza.

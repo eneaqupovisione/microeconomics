@@ -1,0 +1,2 @@
+si intende l'insieme dei servizi lavorativi umani impiegati nel processo produttivo, che le [[il consumatore|famiglie]] scambiano con le [[il produttore|imprese]] per un salario.
+È un nodo del [[diagramma del flusso circolare]] 

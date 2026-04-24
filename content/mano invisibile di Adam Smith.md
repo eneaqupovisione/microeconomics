@@ -1,0 +1,1 @@
+Metafora economica che descrive l'equilibrio emergente nel processo economico delle interazioni tra agenti 

@@ -1,0 +1,1 @@
+Vilfredo Pareto, economista e sociologo italiano di fine 800 

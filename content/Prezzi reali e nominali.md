@@ -1,0 +1,1 @@
+Il prezzo nominale è il prezzo assoluto di un bene espresso in unità monetarie correnti. Il prezzo reale è il prezzo corretto per l'inflazione, ottenuto rapportando il prezzo nominale a un indice generale dei prezzi.

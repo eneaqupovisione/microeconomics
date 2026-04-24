@@ -1,0 +1,2 @@
+Casi particolari dei [[il meccanismo di mercato|equilibrio di mercato]].
+Si ha eccedenza quando il prezzo di mercato è superiore al prezzo di equilibrio. La merce rimane invenduta e si genera pressione ribassista sul prezzo. $$P>P^* \rightarrow Q_S>Q_D$$ Si ha scarsità quando il prezzo di mercato è inferiore al prezzo di equilibrio. La merce non basta per tutti e si genera pressione rialzista sul prezzo: ![[Screenshot 2026-04-24 alle 17.10.54.png]]$$P<P^* \rightarrow Q_S<Q_D$$

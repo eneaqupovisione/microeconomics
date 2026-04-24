@@ -1,0 +1,1 @@
+Si ha quando la struttura dei costi rende inefficiente avere più di un impresa nel mercato: i [[costi fissi]] sono proibitivi, il [[costo marginale]] è basso e pressochè costante, il [[costo medio]] è decrescente (meglio un'impresa che produce da sola invece di due imprese che si spartiscono le quantità prodotte)

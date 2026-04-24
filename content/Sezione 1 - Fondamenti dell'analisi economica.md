@@ -1,0 +1,5 @@
+La microeconomia studia come gli agenti economici prendono decisioni in presenza di risorse scarse e desideri virtualmente illimitati.
+Ogni scelta implica una rinuncia ([[costo-opportunità]]).
+[[il consumatore]] distribuisce il proprio reddito tra beni diversi, e [[Il produttore]] decide come combinare i fattori produttivi.
+[[Oggetto della microeconomia | La microeconomia]] si distingue dalla [[Oggetto della macroeconomia | macroeconomia]] per il livello di analisi: infatti la seconda osserva il sistema economico dall'alto, mentre la prima scende al livello del singolo agente e del singolo [[Capitolo 3 - Il mercato | mercato]] cercando di spiegare il comportamento individuale sull'ipotesi della [[razionalità degli agenti]].
+I protagonisti di questa interazione sono [[il consumatore| le famiglie]], i consumatori che offrono lavoro e domandano beni e servizi, e [[il produttore | le imprese]], i produttori che domandano lavoro e capitale per produrre e vendere quei beni e servizi (vedi [[diagramma del flusso circolare]]).

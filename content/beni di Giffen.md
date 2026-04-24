@@ -1,0 +1,1 @@
+Sono casi estremi dei [[beni inferiori]] per cui all'aumentare del prezzo la domanda aumenta

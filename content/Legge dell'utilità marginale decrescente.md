@@ -1,0 +1,2 @@
+L'[[utilità marginale]] è generalmente decrescente in quanto maggiore sono le quantità possedute minori saranno i benefici marginali ottenuti dall'incremento di essi.
+Questa legge è la ragione per cui le [[curve di indifferenza]] sono [[convessa|convesse]] verso l'origine.

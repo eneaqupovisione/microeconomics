@@ -1,0 +1,1 @@
+l'agente economico che accetta il prezzo di mercato come dato, e decide solo la quantità (da produtte o da comprare)

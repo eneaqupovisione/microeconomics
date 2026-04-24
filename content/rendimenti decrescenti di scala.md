@@ -1,0 +1,2 @@
+Sono i rendimenti tipici di un industria dove un fattore è difficilmente replicabile ed espandere la produzione diventa progressivamente meno efficiente.
+Lo sono le aziende per cui $\lambda<1$ in $f(tL,tK)=t^\lambda \cdot Q$ 

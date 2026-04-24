@@ -1,0 +1,1 @@
+L'intercetta è il punto in cui una curva incontra l'asse cartesiano

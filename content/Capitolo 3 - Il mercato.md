@@ -1,0 +1,5 @@
+Un mercato è un insieme di compratori e venditori che, attraverso le loro interazioni effettive o potenziali, determinano il prezzo di un prodotto.
+La [[Definizione e funzione del mercato|sua funzione]] è coordinare le decisioni decentralizzate di agenti che non si conoscono. 
+Per delimitarlo occorre definirne l' [[Estensione del mercato|estensione]], cioè i confini geografici e la gamma di prodotti inclusi.
+I prezzi che osserviamo sono [[Prezzi reali e nominali|nominali]] : per confrontarli nel tempo vanno corretti, ottenendo i prezzi [[Prezzi reali e nominali|reali]].
+Nei [[Mercati concorrenziali e non concorrenziali|mercati concorrenziali]] nessun singolo agente influenza il prezzo (sono tutti [[price taker]]) mentre in quelli Nei [[Mercati concorrenziali e non concorrenziali|mercati non concorrenziali]] alcune imprese hanno potere di mercato e possono praticare prezzi differenti.

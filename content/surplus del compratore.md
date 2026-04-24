@@ -1,0 +1,1 @@
+benefit che il compratore ottiene dallo scambio, che lo incentiva ad acquistare

@@ -1,0 +1,1 @@
+Il profitto di un impresa che non tiene conto dei [[costo-opportunità|costi opportunità]] quindi può essere positivo anche quando l'impresa sta distruggendo valore economico, nel senso che le risorse impiegate renderebbero di più altrove. $ProfittoContabile=RicaviTotali-CostiEspliciti$ 

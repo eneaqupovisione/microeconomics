@@ -1,0 +1,3 @@
+Si parla di beni "non rivali" quando il consumo da parte di un agente non ridue la quantità disponibile per gli altri.
+Si parla di beni "non escludibili" se è impossibile o molto costoso impedire a qualcuno di consumarlo una volta che è disponibile (ad esempio la luce solare).
+![[Screenshot 2026-04-24 alle 16.00.18.png]] I beni non escludibili e non rivali non vengono prodotti dal mercato in quantità sufficiente (nessuno è escluso dal consumo e nessuno è disposto a pagare volontariamente) e sono in un certo senso [[esternalità negative e positive|esternalità positive]] 
